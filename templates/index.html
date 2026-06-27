@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus ID App</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/face_style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="brand">Nexus <span>ID</span></div>
+  <div class="nav-links">
+    <a href="/" class="active">Home</a>
+    <a href="/register">Register</a>
+    <a href="/recognize">Recognize</a>
+  </div>
+</nav>
+
+<div class="page">
+  <div class="card home-card">
+
+    <h1>Nexus ID</h1>
+    <p class="tagline">
+      Nexus ID — Smart Facial Recognition.<br>
+      Register your face once — get recognized instantly.
+    </p>
+
+    <div class="features">
+      <div class="feature-item">
+        <div class="icon">📸</div>
+        <h4>Register</h4>
+        <p>Capture your face and save it to the system in seconds.</p>
+      </div>
+      <div class="feature-item">
+        <div class="icon">🔍</div>
+        <h4>Recognize</h4>
+        <p>Instantly identify registered faces in real time.</p>
+      </div>
+      <div class="feature-item">
+        <div class="icon">🔒</div>
+        <h4>Secure</h4>
+        <p>Face data is stored locally — never shared externally.</p>
+      </div>
+      <div class="feature-item">
+        <div class="icon">⚡</div>
+        <h4>Fast</h4>
+        <p>Recognition happens in milliseconds using AI.</p>
+      </div>
+    </div>
+
+    <div class="btn-group">
+      <a href="/register" class="btn-primary">Register a Face</a>
+      <a href="/recognize" class="btn-outline">Recognize a Face</a>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

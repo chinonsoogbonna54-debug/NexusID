@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recognize Face — Nexus ID</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/face_style.css') }}">
+</head>
+<body>
+
+<!-- Loading overlay -->
+<div class="loading-overlay" id="loading">
+  <div class="spinner"></div>
+  <p>Analyzing face...</p>
+</div>
+
+<nav class="navbar">
+  <div class="brand">Nexus <span>ID</span></div>
+  <div class="nav-links">
+    <a href="/">Home</a>
+    <a href="/register">Register</a>
+    <a href="/recognize" class="active">Recognize</a>
+  </div>
+</nav>
+
+<div class="page">
+  <div class="card">
+
+    <h2>Recognize a Face</h2>
+    <p class="subtitle">Position your face in the oval and click Scan to identify.</p>
+
+    <!-- Scanner -->
+    <div class="scanner-wrapper" id="scanner">
+      <video id="video" autoplay playsinline></video>
+      <div class="corner-tr"></div>
+      <div class="corner-bl"></div>
+      <div class="face-oval"></div>
+      <div class="scan-line" id="scanLine"></div>
+      <div class="scanner-status" id="scannerStatus">READY</div>
+    </div>
+
+    <button class="btn-primary" onclick="recognize()">🔍 Scan Face</button>
+
+    <!-- Result -->
+    <div class="result-name" id="resultName"></div>
+    <div class="status-box" id="statusBox"></div>
+
+  </div>
+</div>
+
+
+
+<script src="{{ url_for('static', filename='js/recognize.js') }}"></script>
+</body>
+</html>
